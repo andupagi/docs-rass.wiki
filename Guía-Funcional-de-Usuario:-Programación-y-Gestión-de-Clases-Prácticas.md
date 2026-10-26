@@ -1,3 +1,6 @@
+
+<img width="220" height="92" alt="image" src="https://github.com/user-attachments/assets/75026f23-d90b-4144-a752-5670905e18f6" />
+
 Bienvenido/a al manual de uso para la gestión de clases prácticas de la autoescuela. Este documento está pensado para ayudarte en tu trabajo diario desde recepción o secretaría, explicando paso a paso y de forma sencilla cómo organizar los horarios de los profesores, dar de alta nuevas prácticas y llevar el seguimiento de los alumnos.
 
 ---
@@ -12,8 +15,6 @@ Para empezar a gestionar los horarios de la autoescuela, sigue estos pasos:
 3. Una vez dentro de la aplicación, dirígete al menú principal y haz clic en la opción **"Prácticas"**. Desde ahí tendrás acceso directo a las dos vistas de trabajo disponibles (**Vista de Cuadrícula / Horario** y **Vista de Listado**).
 
 ---
-<img width="220" height="92" alt="image" src="https://github.com/user-attachments/assets/75026f23-d90b-4144-a752-5670905e18f6" />
-
 
 # Manual: programar clases prácticas
 
@@ -67,6 +68,7 @@ El profesor tiene **horario** ese día. Si no, verás **«No trabaja este día»
 2. Las dos formas de trabajar
 
 Para el día a día usa la **Cuadrícula** (el calendario). Para consultas y cierres usa el **Listado** (la tabla). Puedes cambiar de una a otra cuando quieras.
+
 <img width="1050" height="408" alt="image" src="https://github.com/user-attachments/assets/2c71d6df-b10c-4d5c-9cac-0e176b867d04" />
 
 Las tres vistas · cuándo usar cada una **La pantalla de la Cuadrícula**.
@@ -307,7 +309,6 @@ pensado para recepción, secretaría y profesores.
 
 Estados del desplegable «Cambiar…»
 
-Page 9 of 10
 
 Estados del desplegable «Cambiar·» Mapa del proceso · 6 pasos
 
@@ -376,9 +377,6 @@ Los pasos 1 y 2 los haces una vez; el paso 3, una vez por semana; y los pasos 4 
 <img width="1049" height="634" alt="image" src="https://github.com/user-attachments/assets/aa9456d5-5c1c-4027-8ffc-04fd437a7eb0" />
 
 
-# Manual: programar clases prácticas
-
-Oct 26, 2026
 
 ### Cómo usar este manual
 
@@ -434,4 +432,4 @@ Los pasos 1 y 2 los haces una vez; el paso 3, una vez por semana; y los pasos 4 
 - Bloquear la comida o una cita del profesor → 6. Bloquear tiempo del profesor
 - Preparar la semana siguiente de golpe → 7. Copiar la semana y auto-asignar
 
-Page 13 of 13Page 1 of 10
+
