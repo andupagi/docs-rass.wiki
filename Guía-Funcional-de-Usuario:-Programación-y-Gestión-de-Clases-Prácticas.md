@@ -1,5 +1,3 @@
-# Guía Funcional de Usuario: Programación y Gestión de Clases Prácticas
-
 Bienvenido/a al manual de uso para la gestión de clases prácticas de la autoescuela. Este documento está pensado para ayudarte en tu trabajo diario desde recepción o secretaría, explicando paso a paso y de forma sencilla cómo organizar los horarios de los profesores, dar de alta nuevas prácticas y llevar el seguimiento de los alumnos.
 
 ---
